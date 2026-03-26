@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Ariella 👋
 
-<!--
-**ariellacohn/ariellacohn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science & Cognitive Science student at UC Berkeley, graduating May 2026. 
+Originally from Cape Town, South Africa.
 
-Here are some ideas to get you started:
+I build end-to-end data and ML systems, from pipelines and models to the 
+business framing that makes results actionable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔍 Featured Projects
+
+### [Credit Card Fraud Detection](https://github.com/ariellacohn/fraud-detection)
+Gradient boosting classifier on 284k imbalanced transactions (0.17% fraud rate). 
+Focus on production-relevant evaluation — AUPRC, threshold analysis, and 
+precision-recall tradeoffs framed as business cost decisions.
+`Python` `scikit-learn` `pandas` `matplotlib`
+> AUPRC: 0.70 | Optimized F1: 0.78 | Recall at default threshold: 91%
+
+### [Business Spend Analytics](https://github.com/ariellacohn/spend-analytics)
+End-to-end spend intelligence analysis covering RFM customer segmentation, 
+transaction anomaly detection (IQR + z-score), discount impact analysis, 
+and an executive KPI dashboard.
+`Python` `pandas` `seaborn` `scipy`
+> Discount correlation with margin: r = -0.864 | 11.7% of transactions flagged
+
+---
+
+## 🧰 Tech Stack
+
+**Languages:** Python, SQL, Java  
+**ML & Data:** scikit-learn, XGBoost, pandas, NumPy, statsmodels, Spark  
+**Infrastructure:** AWS (Athena, Glue, S3), Docker, Airflow, dbt, Snowflake  
+**Visualization:** Tableau, Matplotlib, Seaborn, PowerBI  
+**Tools:** Git, Jupyter, Looker, Hex
+
+---
+
+## 📬 Let's Connect!
+[LinkedIn](https://www.linkedin.com/in/ariellacohn/) • ariellacohn@berkeley.edu
